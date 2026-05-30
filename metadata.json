@@ -1,0 +1,6 @@
+{
+  "name": "MotoVerse",
+  "description": "Premium luxury motorcycle showroom website with dynamic specs glassmorphism interfaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
